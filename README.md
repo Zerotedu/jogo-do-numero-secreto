@@ -2,7 +2,7 @@
 
 Jogo de adivinhação no navegador: o computador sorteia um número de 1 a 50 e dá dicas de "maior" ou "menor" até você acertar.
 
-**[Jogar online](https://jogo-tau-brown.vercel.app)**
+**[Jogar online](https://zerotedu.github.io/jogo-do-numero-secreto/)**
 
 ## O que ele faz
 
